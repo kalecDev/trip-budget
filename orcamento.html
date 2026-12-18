@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<meta charset="UTF-8">
+<html>
+    <head> 
+        <title>Welcome!</title>
+        <style>
+        </style>
+    </head>
+    <body>
+
+        <div class="welcome_CSS" id="signdiv"><h1 id="sign">Welcome! This Web Page Is To Help Out With Budgets For Trips! Hope You'll Like It.</h1></div>
+
+
+        <div class="button_CSS" id="button_div"><input type="text" name="" id="addinput"><button class="style_button" id="addbutton">add</button></div>
+        <script>
+            const title = document.getElementById("sign");
+
+            const addButton = document.getElementById("addbutton");
+
+            title.addEventListener("click", () => {
+                console.log("Title clicked!");
+            })
+
+            addButton.addEventListener("click", () => {
+                console.log("Button clicked!");
+            })
+
+        </script>
+    </body>
+</html>
